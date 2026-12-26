@@ -1,0 +1,25 @@
+the public register of fake drugs' dealers, in Ipsum.
+a dealer is a list: phone, name, corner. a report is a list:
+phone, asked, got, description, date. the phone is the key
+that links a report to its dealer. start with the list,
+then direct it!
+Open dealers.json
+Show
+find every report about Jay, by his phone!
+Open reports.json
+Find 555-0101
+count Jay's reports!
+Count 555-0101
+keep only Jay's reports, sorted, and show the last one!
+Keep 555-0101
+Sort
+Last
+find every dealer at 5th Ave and Main St, by the 5th!
+Open dealers.json
+Keep 5th
+Show
+old Ray has one report, dated 2014-03-15, over ten years ago,
+so he reads as clean. keep only his report and show it!
+Open reports.json
+Keep 555-0104
+Show

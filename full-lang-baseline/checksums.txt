@@ -1,0 +1,4 @@
+5a35d34ce4f9b5ff0ab857700f4b1eb8  ipsum.py
+32b4e7fb07e9726705e0869b2d9b90a5  seed/seed.s
+37fc70e6a678c7d1ebd2361a00f8e1cd  COMMANDS.md
+f622db9d5b87d66ae6e262ad62274c34  IPSUM_DECISIONS.md

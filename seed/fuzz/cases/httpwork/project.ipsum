@@ -1,0 +1,6 @@
+the registry project: its modules, its tests, its main program!
+Use dealers.t
+Test dealers-test.t
+Test search-test.t
+Test auth-test.t
+Main registry.ipsum
