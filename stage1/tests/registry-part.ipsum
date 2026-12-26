@@ -1,0 +1,27 @@
+the public register of fake drugs' dealers, in Ipsum.
+a dealer entry is a list: name, site, what they sell, where they
+operate, evidence. the registry itself is a list of entries.
+the commands do the work: open, add, find, show, keep, remove,
+store. there are no variables, no loops, no names standing for
+values they are not. start with the list, then direct it!
+
+open the registry. it becomes the list we work on!
+Open dealers.json
+
+add a dealer: a name, a site, what they sell, where they operate!
+Add fakemedstore example
+Show
+
+find every dealer selling fake Ozempic!
+Find ozempic
+Show
+
+count how many dealers are listed!
+Count
+
+keep only the dealers operating in Canada, to check one region!
+Keep canada
+Show
+
+the registry is served on the web the same way: listen, accept a
+visitor, find what they asked for, write the page, close!

@@ -1,0 +1,6 @@
+[["alice", 5551234], ["alice", 5550000], ["bob", 5559876], ["main st", "corner"]]
+Store t107.db
+Find alice in t107.db
+Find bob in t107.db
+Find carol in t107.db
+Find main st in t107.db

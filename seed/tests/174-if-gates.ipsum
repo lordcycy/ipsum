@@ -1,0 +1,12 @@
+[red]
+If red nand blue, Add nandyes
+If red nand red, Add nandno
+If red nor blue, Add noryes
+If blue nor green, Add nor2
+If red xor blue, Add xoryes
+If red xor red, Add xorno
+If red xnor red, Add xnoryes
+If red xnor blue, Add xnor2
+If not blue, Add notyes
+If not red, Add notno
+Show

@@ -1,0 +1,6 @@
+POST /report HTTP/1.1
+Host: x
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 46
+
+phone=555&name=x&name=y&corner=z&asked=a&got=b

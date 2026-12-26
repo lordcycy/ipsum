@@ -1,0 +1,182 @@
+=== Part 1: malformed .ipsum programs ===
+prog long-line: seed=ok py=ok  (differs from Python)
+prog long-word: seed=ok py=ok
+prog unmatched-open-bracket: seed=ok py=EXIT 1  (differs from Python)
+prog unmatched-close-bracket: seed=ok py=ok
+prog many-brackets: seed=ok py=EXIT 1  (differs from Python)
+prog unclosed-quote: seed=ok py=ok
+prog quote-only: seed=CRASH signal 11 py=ok  <-- FINDING
+prog null-bytes: seed=ok py=ok  (differs from Python)
+prog invalid-utf8: seed=ok py=EXIT 1  (differs from Python)
+prog many-items: seed=ok py=ok  (differs from Python)
+prog nested-lists: seed=ok py=ok
+prog nested-lists-1000: seed=ok py=EXIT 1  (differs from Python)
+prog loop-huge: seed=HANG py=HANG  <-- FINDING
+prog loop-negative: seed=ok py=ok
+prog loop-nonnumber: seed=ok py=ok  (differs from Python)
+prog loop-zero: seed=ok py=ok
+prog loop-until-never: seed=ok py=ok
+prog loop-nested-deep: seed=ok py=ok
+prog if-malformed: seed=ok py=ok
+prog if-no-comma: seed=ok py=ok
+prog if-empty: seed=ok py=ok  (differs from Python)
+prog math-div-zero: seed=ok py=ok
+prog math-mod-zero: seed=ok py=ok
+prog math-huge: seed=ok py=ok  (differs from Python)
+prog math-negative: seed=ok py=ok
+prog math-only-op: seed=ok py=ok
+prog math-empty: seed=ok py=ok
+prog count-huge-word: seed=ok py=ok
+prog join-huge: seed=ok py=ok  (differs from Python)
+prog split-many: seed=ok py=ok  (differs from Python)
+prog get-out-of-range: seed=ok py=ok
+prog get-zero: seed=ok py=ok
+prog get-negative: seed=ok py=ok
+prog empty-program: seed=ok py=ok
+prog only-comment: seed=ok py=ok
+prog comment-no-bang: seed=ok py=ok
+prog crlf: seed=ok py=ok
+prog no-trailing-newline: seed=ok py=ok
+prog tabs: seed=ok py=ok
+prog only-brackets: seed=ok py=ok
+prog link-malformed: seed=ok py=ok
+prog link-empty: seed=ok py=ok
+prog linked-malformed: seed=ok py=ok
+prog unknown-long: seed=ok py=ok  (differs from Python)
+prog many-lines: seed=HANG py=HANG  <-- FINDING
+prog sort-huge: seed=ok py=ok
+prog randmut-00: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-01: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-02: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-03: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-04: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-05: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-06: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-07: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-08: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-09: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-10: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-11: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-12: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-13: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-14: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-15: seed=ok py=EXIT 1
+prog randmut-16: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-17: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-18: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-19: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-20: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-21: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-22: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-23: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-24: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-25: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-26: seed=ok py=EXIT 1
+prog randmut-27: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-28: seed=ok py=EXIT 1  (differs from Python)
+prog randmut-29: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-00: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-01: seed=ok py=EXIT 1
+prog randbin-02: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-03: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-04: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-05: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-06: seed=ok py=EXIT 1
+prog randbin-07: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-08: seed=ok py=EXIT 1  (differs from Python)
+prog randbin-09: seed=ok py=EXIT 1  (differs from Python)
+=== Part 2: malformed JSON through Open ===
+json truncated-array: seed=ok py=ok
+json truncated-object: seed=CRASH signal 11 py=ok  <-- FINDING
+json unclosed-bracket: seed=ok py=ok
+json unclosed-quote: seed=ok py=ok
+json unclosed-string-eof: seed=ok py=ok
+json empty: seed=ok py=ok
+json whitespace-only: seed=ok py=ok
+json trailing-garbage: seed=ok py=ok
+json trailing-comma: seed=ok py=ok
+json leading-comma: seed=ok py=ok
+json single-quotes: seed=ok py=ok
+json unquoted-keys: seed=ok py=ok
+json duplicate-keys: seed=CRASH signal 11 py=ok  <-- FINDING
+json deep-nest: seed=CRASH signal 11 py=EXIT 1  <-- FINDING
+json deep-nest-100: seed=ok py=ok
+json deep-nest-obj: seed=CRASH signal 11 py=ok  <-- FINDING
+json long-string: seed=ok py=ok
+json long-string-2mb: seed=CRASH signal 11 py=ok  <-- FINDING
+json invalid-utf8: seed=ok py=EXIT 1
+json null-in-string: seed=ok py=ok
+json number-huge: seed=ok py=ok
+json number-float: seed=ok py=ok
+json number-bad: seed=ok py=ok
+json bool-null: seed=ok py=ok
+json bare-number: seed=ok py=ok
+json bare-string: seed=ok py=ok
+json bare-true: seed=ok py=ok
+json many-items: seed=CRASH signal 11 py=ok  <-- FINDING
+json many-items-2000: seed=CRASH signal 11 py=ok  <-- FINDING
+json over-1mb: seed=CRASH signal 11 py=ok  <-- FINDING
+json just-over-1mb: seed=CRASH signal 11 py=ok  <-- FINDING
+json object: seed=CRASH signal 11 py=ok  <-- FINDING
+json empty-array: seed=ok py=ok
+json empty-object: seed=ok py=ok
+json nested-empty: seed=CRASH signal 11 py=ok  <-- FINDING
+json crlf-json: seed=ok py=ok
+json bom: seed=ok py=ok
+json dealers-mut-00: seed=ok py=ok
+json dealers-mut-01: seed=ok py=EXIT 1
+json dealers-mut-02: seed=ok py=EXIT 1
+json dealers-mut-03: seed=ok py=EXIT 1
+json dealers-mut-04: seed=ok py=EXIT 1
+json dealers-mut-05: seed=ok py=EXIT 1
+json dealers-mut-06: seed=ok py=EXIT 1
+json dealers-mut-07: seed=ok py=EXIT 1
+json dealers-mut-08: seed=ok py=EXIT 1
+json dealers-mut-09: seed=ok py=EXIT 1
+json dealers-mut-10: seed=ok py=EXIT 1
+json dealers-mut-11: seed=ok py=EXIT 1
+json dealers-mut-12: seed=ok py=EXIT 1
+json dealers-mut-13: seed=ok py=EXIT 1
+json dealers-mut-14: seed=ok py=EXIT 1
+json dealers-mut-15: seed=ok py=EXIT 1
+json dealers-mut-16: seed=ok py=EXIT 1
+json dealers-mut-17: seed=ok py=EXIT 1
+json dealers-mut-18: seed=ok py=EXIT 1
+json dealers-mut-19: seed=ok py=EXIT 1
+json dealers-mut-20: seed=ok py=EXIT 1
+json dealers-mut-21: seed=ok py=EXIT 1
+json dealers-mut-22: seed=ok py=EXIT 1
+json dealers-mut-23: seed=ok py=EXIT 1
+json dealers-mut-24: seed=ok py=EXIT 1
+json dealers-mut-25: seed=ok py=EXIT 1
+json dealers-mut-26: seed=ok py=EXIT 1
+json dealers-mut-27: seed=ok py=EXIT 1
+json dealers-mut-28: seed=ok py=EXIT 1
+json dealers-mut-29: seed=ok py=EXIT 1
+json randjson-00: seed=ok py=EXIT 1
+json randjson-01: seed=ok py=EXIT 1
+json randjson-02: seed=ok py=EXIT 1
+json randjson-03: seed=ok py=EXIT 1
+json randjson-04: seed=ok py=EXIT 1
+json randjson-05: seed=ok py=EXIT 1
+json randjson-06: seed=ok py=EXIT 1
+json randjson-07: seed=ok py=EXIT 1
+json randjson-08: seed=ok py=EXIT 1
+json randjson-09: seed=ok py=EXIT 1
+
+TOTAL: 86 program cases, 77 JSON cases
+FINDINGS: 14
+  program quote-only: CRASH signal 11
+  program loop-huge: HANG
+  program many-lines: HANG
+  json truncated-object: CRASH signal 11
+  json duplicate-keys: CRASH signal 11
+  json deep-nest: CRASH signal 11
+  json deep-nest-obj: CRASH signal 11
+  json long-string-2mb: CRASH signal 11
+  json many-items: CRASH signal 11
+  json many-items-2000: CRASH signal 11
+  json over-1mb: CRASH signal 11
+  json just-over-1mb: CRASH signal 11
+  json object: CRASH signal 11
+  json nested-empty: CRASH signal 11

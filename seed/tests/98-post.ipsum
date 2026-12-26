@@ -1,0 +1,6 @@
+Post http://127.0.0.1:18123/echo with hello there
+Show
+Post http://127.0.0.1:18123/echo with "hello there"
+Show
+Post http://127.0.0.1:18123/echo
+Show

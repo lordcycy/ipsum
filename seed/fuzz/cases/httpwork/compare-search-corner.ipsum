@@ -1,0 +1,7 @@
+search by corner: the dealers at that corner!
+Open dealers.json
+Add GET
+Add /search
+Add q 5th
+Read search.t
+Show

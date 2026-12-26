@@ -1,0 +1,8 @@
+[65, 66]
+Store bytes copy-src.bin
+[]
+Store bytes copy-dst.bin
+Copy copy-src.bin to copy-dst.bin
+Copy copy-src.bin to copy-dst.bin
+Open copy-dst.bin
+Show

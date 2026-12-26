@@ -1,0 +1,3 @@
+[a]
+Loop(Add b) until count is 3
+Show

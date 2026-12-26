@@ -1,0 +1,7 @@
+search by phone: the dealer with that phone!
+Open dealers.json
+Add GET
+Add /search
+Add q 555-0101
+Read search.t
+Show

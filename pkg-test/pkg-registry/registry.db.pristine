@@ -1,0 +1,2 @@
+["greet", "http://127.0.0.1:18124/modules/greet.t", "greet.t"]
+["shout", "http://127.0.0.1:18124/modules/shout.t", "shout.t"]

@@ -1,0 +1,6 @@
+[tiny, http://127.0.0.1:18123/modules/tiny.t]
+Read packages/share.t
+[tiny]
+Read packages/find.t
+Open pkg-registry/modules/tiny.t
+Show

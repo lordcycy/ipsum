@@ -1,0 +1,20 @@
+[foobar]
+Encode base64url
+Decode base64url
+Show
+[251, 255]
+Encode base64url
+Decode base64url
+Show
+[300]
+Encode base64url
+Show
+[[a, b]]
+Encode base64url
+Show
+["Zg!"]
+Decode base64url
+Show
+["Z"]
+Decode base64url
+Show

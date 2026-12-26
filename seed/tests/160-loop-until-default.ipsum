@@ -1,0 +1,6 @@
+[a]
+Loop(Add b) until b
+Show
+[a]
+Loop(Add b) until b is true
+Show

@@ -1,0 +1,6 @@
+the accept ip test: listen, accept one visitor, show the request.
+the list must carry the visitor's real ip as its third item!
+Listen 18192
+Accept
+Show
+Close

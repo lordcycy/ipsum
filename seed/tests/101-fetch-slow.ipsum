@@ -1,0 +1,2 @@
+Set request time to 1
+Fetch http://127.0.0.1:18123/slow

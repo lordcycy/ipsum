@@ -1,0 +1,12 @@
+Set memory to 0
+Set memory to 999999999999
+Set memory to 4096
+[["a", 1], ["b", 2]]
+Store t145.db
+Open t145.db
+Find a in t145.db
+Count in t145.db
+Set memory to 32
+Open t145.db
+Find b in t145.db
+Count in t145.db

@@ -1,0 +1,47 @@
+[
+  "/report zzloggedzz",
+  [
+    "555-0111",
+    "Jay",
+    "Main St",
+    "Montreal",
+    "Canada",
+    1,
+    "2026-12-09"
+  ],
+  [
+    "POST"
+  ],
+  [
+    "ip",
+    "127.0.0.1"
+  ],
+  [
+    "phone",
+    "555-0222"
+  ],
+  [
+    "name",
+    "Dee"
+  ],
+  [
+    "corner",
+    "Elm",
+    "St"
+  ],
+  [
+    "city",
+    "Montréal"
+  ],
+  [
+    "country",
+    "Canada"
+  ],
+  [
+    "note",
+    "second",
+    "dealer",
+    "montreal",
+    "accent"
+  ]
+]

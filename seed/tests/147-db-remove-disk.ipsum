@@ -1,0 +1,16 @@
+[["m", 100], ["a", 200], ["z", 300], ["b", 400], ["q", 500], ["c", 600], ["y", 700], ["d", 800]]
+Store t147.db
+Set memory to 32
+Remove nope from t147.db
+Count in t147.db
+Remove a from t147.db
+Find a in t147.db
+Find z in t147.db
+Count in t147.db
+Remove z from t147.db
+Find m in t147.db
+Find d in t147.db
+Count in t147.db
+Remove m from t147.db
+Find q in t147.db
+Count in t147.db

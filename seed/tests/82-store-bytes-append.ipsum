@@ -1,0 +1,6 @@
+[72, 105]
+Store bytes bytes-app.bin
+[33]
+Store bytes append bytes-app.bin
+Open bytes-app.bin
+Show

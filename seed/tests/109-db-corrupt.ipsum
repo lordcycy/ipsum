@@ -1,0 +1,12 @@
+[["alice", 5551234], ["bob", 5559876]]
+Store t109.db
+[110, 111, 116]
+Store bytes t109.db
+Open t109.db
+[["alice", 5551234], ["bob", 5559876]]
+Store t109.db
+[110, 111, 116]
+Store bytes t109.db.idx
+Find alice in t109.db
+Find alice in t109missing.db
+Count in t109missing.db

@@ -1,0 +1,8 @@
+[["zebra", 1], ["apple", 2], ["mango", 3], ["apple", 4], ["banana", 5]]
+Store t144.db
+Find zebra in t144.db
+Find apple in t144.db
+Find mango in t144.db
+Find banana in t144.db
+Find cherry in t144.db
+Count in t144.db

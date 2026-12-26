@@ -1,0 +1,3 @@
+the package live test: install greet from the local registry, then use it!
+Main main.ipsum
+Test pkg-test.t

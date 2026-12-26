@@ -1,0 +1,70 @@
+=== HTTP fuzz vs seed ===
+server started
+oversized-request-line: ok resp=0B err=send/recv: [Errno 104] Connection reset by peer
+oversized-header: ok resp=0B err=send/recv: [Errno 104] Connection reset by peer
+many-headers: ok resp=1478B err=None
+no-method: ok resp=217B err=None
+empty-method: ok resp=0B err=None
+weird-method: ok resp=1478B err=None
+lowercase-method: ok resp=1478B err=None
+method-only: ok resp=0B err=None
+no-version: ok resp=1478B err=None
+bad-version: ok resp=1478B err=None
+dotdot-path: ok resp=217B err=None
+dotdot-encoded: ok resp=217B err=None
+null-in-path: ok resp=1478B err=None
+null-byte-path: ok resp=1478B err=None
+long-query: ok resp=0B err=send/recv: [Errno 104] Connection reset by peer
+bad-percent: ok resp=1497B err=None
+percent-edge: ok resp=1497B err=None
+many-params: ok resp=1497B err=None
+no-host: ok resp=1478B err=None
+no-headers-at-all: ok resp=1478B err=None
+lf-only: ok resp=1478B err=None
+no-final-crlf: ok resp=0B err=None
+huge-body: ok resp=0B err=send/recv: [Errno 104] Connection reset by peer
+body-over-64k: ok resp=0B err=send/recv: [Errno 104] Connection reset by peer
+body-length-lie: ok resp=0B err=None
+chunked: ok resp=1497B err=None
+two-requests-pipelined: ok resp=1478B err=None
+binary-garbage: ok resp=0B err=None
+empty-request: ok resp=0B err=None
+just-crlf: ok resp=0B err=None
+nulls-only: ok resp=0B err=None
+huge-path-chars: ok resp=0B err=send/recv: [Errno 104] Connection reset by peer
+header-no-colon: ok resp=1478B err=None
+header-empty-value: ok resp=1478B err=None
+duplicate-host: ok resp=1478B err=None
+absolute-uri: ok resp=217B err=None
+options-star: ok resp=217B err=None
+head-method: ok resp=1478B err=None
+delete-method: ok resp=1141B err=None
+query-no-value: ok resp=1497B err=None
+query-empty-value: ok resp=1497B err=None
+query-plus: ok resp=1497B err=None
+query-unicode: ok resp=1497B err=None
+path-traversal-8: ok resp=217B err=None
+submit-valid: ok resp=316B err=None
+submit-empty: ok resp=316B err=None
+submit-empty-fields: ok resp=316B err=None
+submit-duplicate-field: ok resp=316B err=None
+submit-duplicate-name: ok resp=316B err=None
+submit-missing-field: ok resp=316B err=None
+submit-missing-one: ok resp=316B err=None
+submit-field-4095: ok resp=316B err=None
+submit-field-5000: ok resp=316B err=None
+submit-field-60000: ok resp=316B err=None
+submit-get-form: ok resp=1500B err=None
+submit-query-dup: ok resp=1497B err=None
+--- DoS probes ---
+200 simultaneous idle connections: server alive=True good=True
+50 slow partial requests held 3s: server alive=True good=True
+after slow loris, server alive=True good=True
+--- RST-close probe (5 attacks) ---
+rst-close 1: server alive=True good=True
+rst-close 2: server alive=True good=True
+rst-close 3: server alive=True good=True
+rst-close 4: server alive=True good=True
+rst-close 5: server alive=True good=True
+200 rapid requests: 200 answered in 5.8s, server alive=True
+FINDINGS: 0

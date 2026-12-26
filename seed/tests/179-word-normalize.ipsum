@@ -1,0 +1,40 @@
+[Mia (La Fée) 555-0101, Bob 555-0102]
+Make lower
+Add q la fee
+Match q
+Show
+[Mia (La Fée) 555-0101, Bob 555-0102]
+Make lower
+Add q fée
+Match q
+Show
+[Mia (La Fée) 555-0101, Bob 555-0102]
+Make lower
+Add q fee
+Match q
+Show
+[Mia (La Fée) 555-0101, Bob 555-0102]
+Make lower
+Add q zzz
+Match q
+Show
+[Mia (La Fée) 555-0101, Bob 555-0102]
+Make lower
+Find 5550101
+Show
+[cafe, thé vert]
+Find café
+Show
+[cafe, thé vert]
+Find cafe
+Show
+[Mia (La Fée) 555-0101, Bob 555-0102]
+Make lower
+Find laa
+Show
+[2, -2, -7]
+Keep -2
+Show
+[2]
+If -2 = true, Add yes
+Show

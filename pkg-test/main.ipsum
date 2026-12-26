@@ -1,0 +1,6 @@
+[greet]
+Read packages/install.t
+Read packages/list.t
+Read greet.t
+Link hello to world as greeting
+Linked to hello as greeting

@@ -1,0 +1,3 @@
+[[car, red, 4], [car, red, 2]]
+Keep red
+Show

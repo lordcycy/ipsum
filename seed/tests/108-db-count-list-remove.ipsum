@@ -1,0 +1,9 @@
+[["alice", 5551234], ["bob", 5559876], ["carol", 5551111]]
+Store t108.db
+Count in t108.db
+Remove bob from t108.db
+Show
+Count in t108.db
+Remove dave from t108.db
+Show
+List t108.db

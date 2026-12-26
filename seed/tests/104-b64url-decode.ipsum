@@ -1,0 +1,15 @@
+[251, 255]
+Encode base64url
+Show
+["-_8"]
+Decode base64url
+Show
+[Zm9vYmFy]
+Decode base64url
+Show
+["Zg=="]
+Decode base64url
+Show
+[""]
+Decode base64url
+Show

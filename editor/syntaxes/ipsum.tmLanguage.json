@@ -1,0 +1,106 @@
+{
+  "name": "Ipsum",
+  "scopeName": "source.ipsum",
+  "fileTypes": [
+    "ipsum",
+    "t"
+  ],
+  "patterns": [
+    {
+      "include": "#comment-one-line"
+    },
+    {
+      "include": "#question"
+    },
+    {
+      "include": "#comment-multi-line"
+    },
+    {
+      "include": "#string"
+    },
+    {
+      "include": "#command"
+    },
+    {
+      "include": "#logic-value"
+    },
+    {
+      "include": "#number"
+    },
+    {
+      "include": "#bracket"
+    }
+  ],
+  "repository": {
+    "comment-one-line": {
+      "match": "^\\s*[a-z].*!\\s*$",
+      "name": "comment.line.ipsum"
+    },
+    "question": {
+      "begin": "^(?=.+\\?\\s*$)",
+      "end": "\\?",
+      "name": "entity.name.function.ipsum",
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.definition.question.ipsum"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#string"
+        },
+        {
+          "include": "#logic-value"
+        },
+        {
+          "include": "#number"
+        },
+        {
+          "include": "#question-word"
+        },
+        {
+          "match": "[-+*/%<>=]+",
+          "name": "keyword.operator.ipsum"
+        }
+      ]
+    },
+    "comment-multi-line": {
+      "begin": "^\\s*([a-z])",
+      "beginCaptures": {
+        "1": {
+          "name": "comment.block.ipsum"
+        }
+      },
+      "end": "!\\s*$",
+      "name": "comment.block.ipsum"
+    },
+    "string": {
+      "match": "\"[^\"]*\"",
+      "name": "string.quoted.double.ipsum"
+    },
+    "command": {
+      "match": "^\\s*(Accept|Add|And|Bytes|Change|Check|Close|Codes|Copy|Count|Days|Debug|Decode|Encode|Fetch|Find|First|Flatten|Format|Gather|Get|Hash|If|Join|Keep|Last|Length|Link|Linked|List|Listen|Load|Loop|Main|Make|Match|Not|Open|Or|Point|Post|Random|Read|Remove|Replace|Reverse|Run|Say|Serve|Set|Show|Shuffle|Sort|Split|Store|Subtract|Sum|Take|Test|Use|Verify|Weekday|Write)\\b",
+      "captures": {
+        "1": {
+          "name": "keyword.control.ipsum"
+        }
+      }
+    },
+    "question-word": {
+      "match": "(?i:\\b(?:day|how|is|month|what|where|which|year|ymd)\\b)",
+      "name": "keyword.control.ipsum"
+    },
+    "logic-value": {
+      "match": "(?i:\\b(?:both|false|neither|true)\\b)",
+      "name": "constant.language.ipsum"
+    },
+    "number": {
+      "match": "\\b\\d{4}-\\d{1,2}-\\d{1,2}\\b|\\b\\d+(?:\\.\\d+)?\\b",
+      "name": "constant.numeric.ipsum"
+    },
+    "bracket": {
+      "match": "[\\[\\]()]",
+      "name": "punctuation.section.ipsum"
+    }
+  }
+}

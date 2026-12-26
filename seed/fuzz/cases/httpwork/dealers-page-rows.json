@@ -1,0 +1,44 @@
+[
+  [
+    [
+      "<a",
+      "href=\"/dealer?phone="
+    ],
+    "555-0101",
+    [
+      "\">"
+    ],
+    "555-0101 Jay Main St Montreal Canada 6 2026-12-09",
+    [
+      "</a>"
+    ]
+  ],
+  [
+    [
+      "<a",
+      "href=\"/dealer?phone="
+    ],
+    "@mia_telegram",
+    [
+      "\">"
+    ],
+    "@mia_telegram Mia Main St Montreal Canada 1 2026-12-09",
+    [
+      "</a>"
+    ]
+  ],
+  [
+    [
+      "<a",
+      "href=\"/dealer?phone="
+    ],
+    "signaluser.123",
+    [
+      "\">"
+    ],
+    "signaluser.123 Sig Elm St Montreal Canada 1 2026-12-09",
+    [
+      "</a>"
+    ]
+  ]
+]

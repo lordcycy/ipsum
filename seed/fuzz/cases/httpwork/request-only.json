@@ -1,0 +1,34 @@
+[
+  [
+    "ip",
+    "127.0.0.1"
+  ],
+  [
+    "phone",
+    "555-0222"
+  ],
+  [
+    "name",
+    "Dee"
+  ],
+  [
+    "corner",
+    "Elm",
+    "St"
+  ],
+  [
+    "city",
+    "Montréal"
+  ],
+  [
+    "country",
+    "Canada"
+  ],
+  [
+    "note",
+    "second",
+    "dealer",
+    "montreal",
+    "accent"
+  ]
+]

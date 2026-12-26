@@ -1,0 +1,7 @@
+search by name: the dealer with that name!
+Open dealers.json
+Add GET
+Add /search
+Add q Jay
+Read search.t
+Show

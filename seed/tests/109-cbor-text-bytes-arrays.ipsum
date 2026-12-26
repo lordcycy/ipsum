@@ -1,0 +1,15 @@
+[100, 73, 69, 84, 70]
+Decode cbor
+Show
+[68, 1, 2, 3, 4]
+Decode cbor
+Show
+[128]
+Decode cbor
+Show
+[131, 1, 2, 3]
+Decode cbor
+Show
+[129, 129, 129, 1]
+Decode cbor
+Show

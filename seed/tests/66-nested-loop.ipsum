@@ -1,0 +1,3 @@
+[a]
+Loop(Loop(Add x)*2)*2
+Show

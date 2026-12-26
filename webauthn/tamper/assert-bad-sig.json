@@ -1,0 +1,8 @@
+{
+  "rpId": "fakedrugdealsregistry.6crl.com",
+  "origin": "https://fakedrugdealsregistry.6crl.com",
+  "credentialId": "14Om7MCDtEe6PGxXWpbVng",
+  "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiQnNkeWh4azJweERST19IOGdjVDI4eUhoYUpiaFFHRElkSXc1VzdtYzZoNCIsIm9yaWdpbiI6Imh0dHBzOi8vZmFrZWRydWdkZWFsc3JlZ2lzdHJ5LjZjcmwuY29tIn0",
+  "authenticatorData": "EAt0lIOmmJMkr2BG4JZns4PRpG6ScsPnjevS1B6hpFIBAAAAAQ",
+  "signature": "MUQCIDx2rU_aV6VKsqRsGHw35ExUBz7rMchOt1vkS4rKH44NAiB1smM8W3IaIQcftYATIi7G8a8GObgxysR-S2vBRUyEeg"
+}

@@ -1,0 +1,11 @@
+[["alpha", 1], ["bravo", 2], ["charlie", 3], ["delta", 4], ["echo", 5]]
+Store t146.db
+Set memory to 32
+Open t146.db
+Find alpha in t146.db
+Find echo in t146.db
+Count in t146.db
+Remove charlie from t146.db
+Find charlie in t146.db
+Count in t146.db
+Find alpha in t146.db

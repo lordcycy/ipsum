@@ -1,0 +1,10 @@
+[a, b, c]
+Set request size to 65536
+Set connections waiting to 128
+Set field size to 4095
+Set request time to 60
+Set request size to 1
+Set connections waiting to 1
+Set field size to 1
+Set request time to 1
+Show

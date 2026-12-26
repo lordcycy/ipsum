@@ -1,0 +1,18 @@
+the registry site: the public register of fake drugs' dealers,
+served on the web. open the dealers, link each path to the
+transformation that answers it, listen, and serve!
+Open dealers.json
+Link / to home.t as route
+Link /search to search.t as route
+Link /dealer to dealer.t as route
+Link /dealers to dealers-page.t as route
+Link /cities to cities.t as route
+Link /report to report.t as route
+Link /stats to stats.t as route
+Link /moderate to moderate.t as route
+Link /login to login.t as route
+Link /login-verify to login-verify.t as route
+Link /enroll to enroll.t as route
+Link /enroll-verify to enroll-verify.t as route
+Listen 18080
+Loop(Serve)

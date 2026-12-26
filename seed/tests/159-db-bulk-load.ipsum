@@ -1,0 +1,18 @@
+Load bulk159.txt into t159.db
+Find dave in t159.db
+Count in t159.db
+Load bad159.txt into t159.db
+Find dave in t159.db
+Count in t159.db
+Load bad159.txt into new159.db
+Count in new159.db
+Load empty159.txt into empty159.db
+Count in empty159.db
+Load one159.txt into t159.db
+Count in t159.db
+Find dave in t159.db
+Load missing159.txt into t159.db
+Count in t159.db
+Load into t159.db
+Open t159.db
+Show

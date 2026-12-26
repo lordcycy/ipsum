@@ -1,0 +1,9 @@
+this is stage one: the interpreter in Ipsum itself!
+it reads a target program and runs it, the same as the seed does.
+the target program is a file named target.ipsum, in this directory!
+open it: it becomes a list of its lines, one line per item!
+Open target.ipsum
+add a last line that ends the run: it is a comment, so it runs as nothing!
+Add stage one done!
+run the lines, one at a time, until only the target list is left!
+Loop(Read step.t) until count is 1

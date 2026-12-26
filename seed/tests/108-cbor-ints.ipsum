@@ -1,0 +1,27 @@
+[0]
+Decode cbor
+Show
+[1]
+Decode cbor
+Show
+[23]
+Decode cbor
+Show
+[24, 24]
+Decode cbor
+Show
+[32]
+Decode cbor
+Show
+[56, 99]
+Decode cbor
+Show
+[27, 0, 0, 0, 1, 0, 0, 0, 0]
+Decode cbor
+Show
+[27, 127, 255, 255, 255, 255, 255, 255, 255]
+Decode cbor
+Show
+[59, 127, 255, 255, 255, 255, 255, 255, 255]
+Decode cbor
+Show

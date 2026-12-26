@@ -1,0 +1,29 @@
+[165, 1, 2, 3, 38, 32, 1, 33, 88, 32, 96, 254, 212, 186, 37, 90, 157, 49, 201, 97, 235, 116, 198, 53, 109, 104, 192, 73, 184, 146, 59, 97, 250, 108, 230, 105, 98, 46, 96, 242, 159, 182, 34, 88, 32, 121, 3, 254, 16, 8, 184, 188, 153, 164, 26, 233, 233, 86, 40, 188, 100, 242, 241, 178, 12, 45, 126, 159, 81, 119, 163, 194, 148, 212, 70, 34, 153]
+Decode cbor
+Store coseobj.json
+Open coseobj.json
+Keep -2
+Take first
+Flatten
+Take rest
+Flatten
+Flatten
+Encode base64url
+Show
+Open coseobj.json
+Keep -3
+Take first
+Flatten
+Take rest
+Flatten
+Flatten
+Encode base64url
+Show
+Open coseobj.json
+Keep 3
+Take first
+Flatten
+Take rest
+Flatten
+Flatten
+Show

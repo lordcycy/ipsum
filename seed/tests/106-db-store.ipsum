@@ -1,0 +1,5 @@
+[["alice", 5551234], ["bob", 5559876]]
+Store t106.db
+Open t106.db
+Show
+List t106.db

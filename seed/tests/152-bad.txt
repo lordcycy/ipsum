@@ -1,0 +1,4 @@
+[a, b]
+Keep red
+Bogus command here
+Show

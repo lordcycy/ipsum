@@ -1,0 +1,93 @@
+# compiler.ipsum: the Ipsum compiler, Stage 2.
+# It turns an Ipsum program (target.ipsum) into a native x86-64
+# Linux executable (out.elf). It reads the target, and for each
+# line emits machine code that loads its arguments and calls a
+# runtime routine, then writes the executable. No assembly in
+# between: the machine code is built as lists of byte numbers.
+#
+# How it is run (from the stage2 directory):
+#   copy the program to compile to target.ipsum, then run
+#   python3 ../ipsum.py compiler.ipsum
+#   or ../seed/ipsum compiler.ipsum
+# and out.elf is the compiled program.
+#
+# The output file is built in order: the ELF header, the runtime
+# bytes, the startup code, then one block per target line (code,
+# then that line's data, then a jump over the data), then the
+# exit, then zero padding to 1 MB. Each line's data sits right
+# after its code so the code can reach it, and the jump skips
+# over it to the next line.
+
+# Set up the output: the header, then the runtime, then the
+# startup code. The header and the startup code are byte lists
+# the generator baked; the runtime is copied byte for byte.
+Open header.json
+Store bytes out.elf
+Copy runtime.bin to out.elf
+Open init.json
+Store bytes append out.elf
+
+# The lines to compile: the target program, with a sentinel at
+# the end so the loop knows when it is done.
+Open target.ipsum
+Add sentinel-done!
+Store lines.json
+
+# The position in the code, counting from the start of the code
+# section. It starts at the startup's length, read from
+# initlen.json (written by gen-emitters.py): the startup is the
+# heap mmap plus the rt_init_lists call and the handle setup, and
+# its length changes when that setup changes, so it is read, not
+# hardcoded. Each line adds its code, its data, and its jump
+# (5 bytes). The compiler reads this to work out where a line's
+# data will sit, so the code can point at it.
+Open initlen.json
+Store pos.json
+
+# Put the lines back as the working list, then compile one line
+# per step, until only the sentinel is left.
+# No multi-line comment is open at the start.
+[0]
+Store comment.json
+# The read stack starts empty: every Read pushes the outer lines
+# here and pops them back, so nested Reads do not lose them.
+[]
+Store readstack.json
+# The If nesting depth starts at 0, and no subroutine is defined
+# yet. The If-parsing files start empty so a subroutine
+# definition can save and restore them safely. No comment is open
+# and no lines are being skipped at the start. The Loop files
+# start empty too: the body-compilation level files save and
+# restore them, so they must exist before the first save.
+[0]
+Store ifdepth.json
+[]
+Store subaddrs.json
+[0]
+Store subdepth.json
+[0]
+Store skipflag.json
+[]
+Store ifcond.json
+[]
+Store ifval.json
+[]
+Store ifcondlen.json
+[]
+Store loopstart.json
+[]
+Store loopn.json
+[]
+Store condword.json
+[]
+Store targetword.json
+Open lines.json
+Loop(Read step.t) until count is 1
+
+# The exit. No zero padding is needed: the header says the
+# file is 1 MB, but the loader maps what is there and fills
+# the rest with zeros, so a shorter file still runs. Padding
+# would cost the seed its whole heap (each chunk is a list of
+# 4096 numbers the seed never frees), for nothing.
+Open exit.json
+Store bytes append out.elf

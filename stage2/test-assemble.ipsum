@@ -1,0 +1,7 @@
+[72, 101, 108, 108, 111]
+Store bytes asm-test.bin
+[33]
+Store bytes append asm-test.bin
+Copy asm-test.bin to asm-test2.bin
+Open asm-test2.bin
+Show

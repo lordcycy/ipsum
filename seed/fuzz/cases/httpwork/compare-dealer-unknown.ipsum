@@ -1,0 +1,4 @@
+the dealer page for an unknown phone: dealer not found!
+[GET, /dealer, phone 555-9999]
+Read dealer.t
+Show

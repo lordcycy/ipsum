@@ -1,0 +1,4 @@
+the dealer page for Jay: three reports, count 3!
+[GET, /dealer, phone 555-0101]
+Read dealer.t
+Show

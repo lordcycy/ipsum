@@ -1,0 +1,6 @@
+[["café", "555-1234", "Montréal"], ["thé", "555-9876", "Québec"]]
+Store t141.db
+Open t141.db
+Show
+Find café in t141.db
+Show
