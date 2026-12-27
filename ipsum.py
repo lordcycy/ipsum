@@ -7114,12 +7114,11 @@ def run_tests():
         assert s[0][1] == wa_cred, 'session credential is %r' % (s,)
         assert len(s[0][0]) == 43, 'session token is %r' % (s,)
         # Expiry is year, month, day flattened into the session
-        # (see v-accept.t). Known wart: the month can come back as
-        # a numeric string ("1" for January) instead of an int, so
-        # accept either here and fix the type in expiry.t later.
+        # (see v-accept.t), all three as numbers. January used to
+        # come back as the word "1"; exp-year.t now makes it by
+        # arithmetic (13 - 12), so this check stays strict.
         assert len(s[0]) == 5 and all(
-            isinstance(v, int) or (isinstance(v, str) and v.isdigit())
-            for v in s[0][2:]), \
+            isinstance(v, int) for v in s[0][2:]), \
             'session expiry is not numeric %r' % (s,)
 
     def wa_setup_replay(d):
